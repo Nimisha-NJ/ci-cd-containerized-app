@@ -1,5 +1,5 @@
 function getMessage() {
-    return "Hello! CI/CD pipeline is working.";
+    return "Hello! CI/CD pipeline is successfully automated.";
 }
 
 module.exports = getMessage;
